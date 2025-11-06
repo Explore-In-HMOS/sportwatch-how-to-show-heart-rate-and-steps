@@ -1,0 +1,21 @@
+<div class="container">
+
+    <div class="main-screen">
+        <text class="title">{{sensorResult}}</text>
+
+
+
+        <div class="button-container">
+            <div class="step-btn" onclick="subscribeStepCounter">
+                <image src="../../common/step.png" class="button-icon"></image>
+            </div>
+            <div class="body-btn" onclick="subscribeOnBodyState">
+                <image src="../../common/body.png" class="button-icon"></image>
+            </div>
+            <div class="heart-btn" onclick="subscribeHeartRate">
+                <image src="../../common/heart.png" class="button-icon"></image>
+            </div>
+        </div>
+    </div>
+
+</div>
