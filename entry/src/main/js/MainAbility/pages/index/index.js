@@ -83,5 +83,5 @@ export default {
 
     unsubscribeOnBodyState() {
         sensor.unsubscribeOnBodyState();
-    },
+    }
 };
