@@ -1,8 +1,8 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
 
-# How to Use Sensor in Lite Wearable Apps
+# How to Use Sensor in SportWatch Apps
 
-This applications show that how can sensor be used for lite wearable apps. In this tutorial, the application shows the steps, heart rate and body state
+This applications show that how can sensor be used for SportWatch apps. In this tutorial, the application shows the steps, heart rate and body state
 
 # Preview
 
