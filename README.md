@@ -1,8 +1,8 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
 
-# How to Use Sensor in SportWatch Apps
+# How To Show Heart Rate And Steps
 
-This applications show that how can sensor be used for SportWatch apps. In this tutorial, the application shows the steps, heart rate and body state
+This application shows how to use the sensor module in SportWatch apps. It shows the step count, heart rate and on-body state.
 
 # Preview
 
@@ -21,9 +21,9 @@ This applications show that how can sensor be used for SportWatch apps. In this 
 
 ## Stack
 
-- **Languages**: ArkTS, ArkUI
+- **Languages**: JS, HML, CSS
 - **Frameworks**: HarmonyOS 5.1.0(18)
-- **Tools**: DevEco Studio Vers 5.1.0.828SP1,
+- **Tools**: DevEco Studio Vers 5.1.0.828SP1
 - **Libraries**: @system.sensor
 
 ## Required Permissions
@@ -81,7 +81,7 @@ This applications show that how can sensor be used for SportWatch apps. In this 
 
 # Constraints and Restrictions
 
-## Suported Devices
+## Supported Devices
 
   - Huawei Sport (Lite) Watch GT 4/5/6
   - Huawei Sport (Lite) GT4/5 Pro
@@ -91,11 +91,11 @@ This applications show that how can sensor be used for SportWatch apps. In this 
 
 ## Limitations
 
-- Application needs to be launch on real devices to use sensor data
+- The application must run on a real device to read sensor data
 
 # License
 
-Application is distributed under the terms of the MIT License
+**How To Show Heart Rate And Steps** is distributed under the terms of the MIT License.
 See the [LICENSE](/LICENSE) for more information.
 
 

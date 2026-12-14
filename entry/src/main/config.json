@@ -30,26 +30,6 @@
     ],
     "reqPermissions": [
       {
-        "name": "ohos.permission.ACCELEROMETER",
-        "reason": "Access accelerometer sensor data",
-        "usedScene": {
-          "ability": [
-            "MainAbility"
-          ],
-          "when": "always"
-        }
-      },
-      {
-        "name": "ohos.permission.GYROSCOPE",
-        "reason": "Access gyroscope sensor data",
-        "usedScene": {
-          "ability": [
-            "MainAbility"
-          ],
-          "when": "always"
-        }
-      },
-      {
         "name": "ohos.permission.READ_HEALTH_DATA",
         "reason": "Access heart rate and health data",
         "usedScene": {
@@ -62,66 +42,6 @@
       {
         "name": "ohos.permission.ACTIVITY_MOTION",
         "reason": "Access step counter and motion data",
-        "usedScene": {
-          "ability": [
-            "MainAbility"
-          ],
-          "when": "always"
-        }
-      },
-      {
-        "name": "ohos.permission.MANAGE_USER_STORAGE",
-        "reason": "Access sensor data storage",
-        "usedScene": {
-          "ability": [
-            "MainAbility"
-          ],
-          "when": "always"
-        }
-      },
-      {
-        "name": "ohos.permission.DISTRIBUTED_DATASYNC",
-        "reason": "Sync sensor data across devices",
-        "usedScene": {
-          "ability": [
-            "MainAbility"
-          ],
-          "when": "always"
-        }
-      },
-      {
-        "name": "ohos.permission.LOCATION",
-        "reason": "Access location based sensors",
-        "usedScene": {
-          "ability": [
-            "MainAbility"
-          ],
-          "when": "always"
-        }
-      },
-      {
-        "name": "ohos.permission.APPROXIMATELY_LOCATION",
-        "reason": "Access approximate location sensors",
-        "usedScene": {
-          "ability": [
-            "MainAbility"
-          ],
-          "when": "always"
-        }
-      },
-      {
-        "name": "ohos.permission.VIBRATE",
-        "reason": "Use vibration for sensor feedback",
-        "usedScene": {
-          "ability": [
-            "MainAbility"
-          ],
-          "when": "always"
-        }
-      },
-      {
-        "name": "ohos.permission.ACCESS_BLUETOOTH",
-        "reason": "Access Bluetooth sensors",
         "usedScene": {
           "ability": [
             "MainAbility"
